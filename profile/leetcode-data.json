@@ -1,6 +1,6 @@
 {
   "username": "muhammadanas20",
-  "ranking": 1296183,
+  "ranking": 1296753,
   "solved": {
     "All": 139,
     "Easy": 61,
@@ -9,8 +9,8 @@
   },
   "questions": {
     "All": 4129,
-    "Easy": 979,
-    "Medium": 2154,
+    "Easy": 978,
+    "Medium": 2155,
     "Hard": 996
   },
   "beats": {
@@ -218,5 +218,5 @@
     }
   ],
   "source": "mirror: faisalshohag",
-  "updatedAt": "2026-12-01"
+  "updatedAt": "2026-12-02"
 }
