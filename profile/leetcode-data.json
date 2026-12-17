@@ -1,6 +1,6 @@
 {
   "username": "muhammadanas20",
-  "ranking": 1305139,
+  "ranking": 1305700,
   "solved": {
     "All": 139,
     "Easy": 61,
@@ -217,6 +217,6 @@
       "slug": "find-the-minimum-and-maximum-number-of-nodes-between-critical-points"
     }
   ],
-  "source": "mirror: faisalshohag",
+  "source": "mirror: alfa-leetcode-api",
   "updatedAt": "2026-12-17"
 }
