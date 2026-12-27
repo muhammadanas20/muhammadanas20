@@ -8,10 +8,10 @@
     "Hard": 14
   },
   "questions": {
-    "All": 4152,
-    "Easy": 982,
-    "Medium": 2166,
-    "Hard": 1004
+    "All": 4156,
+    "Easy": 983,
+    "Medium": 2168,
+    "Hard": 1005
   },
   "beats": {
     "Easy": 79.3,
@@ -218,5 +218,5 @@
     }
   ],
   "source": "mirror: faisalshohag",
-  "updatedAt": "2026-12-26"
+  "updatedAt": "2026-12-27"
 }
